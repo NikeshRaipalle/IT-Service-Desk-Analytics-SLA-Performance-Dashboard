@@ -296,7 +296,7 @@ Built as part of an independent data analytics portfolio to demonstrate end-to-e
 
 **Domain:** IT Operations · Helpdesk Analytics · SLA Management
 
-**Connect:** [LinkedIn](https://www.linkedin.com/in/pratikshadandriyal) · [GitHub](https://github.com/pratikshadandriyal)
+**Connect:** [LinkedIn](https://www.linkedin.com/in/nikesh-raipalle-705b23281/) · [GitHub](https://github.com/NikeshRaipalle)
 
 
 
